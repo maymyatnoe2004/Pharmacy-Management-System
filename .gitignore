@@ -1,0 +1,22 @@
+# NetBeans / Ant generated files
+**/build/
+**/dist/
+**/nbproject/private/
+**/nbbuild/
+**/nbdist/
+
+# Compiled and packaged files
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE and operating system files
+.DS_Store
+Thumbs.db
+*.log
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example

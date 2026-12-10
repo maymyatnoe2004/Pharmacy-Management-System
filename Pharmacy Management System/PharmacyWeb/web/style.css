@@ -1,0 +1,166 @@
+/* =========================================
+   SIDEBAR
+   ========================================= */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 250px;
+    height: 100vh;
+
+    background: #ffffff;
+
+    border-right: 1px solid #e5e7eb;
+
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.05);
+
+    z-index: 1000;
+
+    overflow-y: auto;
+}
+
+
+/* =========================================
+   SIDEBAR LOGO
+   ========================================= */
+
+.sidebar-logo {
+    height: 100px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.sidebar-logo h2 {
+    margin: 0;
+
+    font-size: 22px;
+
+    color: #168a63;
+}
+
+.sidebar-logo p {
+    margin: 5px 0 0;
+
+    font-size: 12px;
+
+    color: #777;
+}
+
+
+/* =========================================
+   SIDEBAR MENU
+   ========================================= */
+
+.sidebar-menu {
+    padding: 20px 12px;
+}
+
+
+/* =========================================
+   SIDEBAR LINK
+   ========================================= */
+
+.sidebar-link {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 13px 16px;
+
+    margin-bottom: 7px;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    color: #444;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    transition: all 0.2s ease;
+}
+
+.sidebar-link span:first-child {
+    width: 25px;
+
+    text-align: center;
+
+    font-size: 18px;
+}
+
+
+/* Hover */
+
+.sidebar-link:hover {
+    background: #eaf8f2;
+
+    color: #168a63;
+
+    transform: translateX(3px);
+}
+
+
+/* Active */
+
+.sidebar-link.active {
+    background: #168a63;
+
+    color: white;
+}
+
+
+/* Logout */
+
+.logout-link:hover {
+    background: #ffecec;
+
+    color: #d93636;
+}
+
+
+/* =========================================
+   MAIN CONTENT
+   ========================================= */
+
+.main-content {
+    margin-left: 250px;
+
+    min-height: 100vh;
+
+    padding: 25px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 210px;
+    }
+
+    .main-content {
+        margin-left: 210px;
+    }
+
+}
